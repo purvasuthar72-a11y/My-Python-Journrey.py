@@ -1,19 +1,18 @@
 import json
 from datetime import date
-
-FILE_NAME = "expenses.json"
+mini expense tracker = "expenses.json"
 
 
 def load_expenses():
     try:
-        with open(FILE_NAME, "r") as file:
+        with open(mini expense tracker, "r") as file:
             return json.load(file)
     except FileNotFoundError:
         return []
 
 
 def save_expenses(expenses):
-    with open(FILE_NAME, "w") as file:
+    with open(mini expense tracker, "w") as file:
         json.dump(expenses, file, indent=2)
 
 
